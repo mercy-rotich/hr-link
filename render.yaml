@@ -1,0 +1,11 @@
+# One-click hosting on Render (https://render.com): New → Blueprint → pick this repo.
+services:
+  - type: web
+    name: hr-link
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

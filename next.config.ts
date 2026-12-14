@@ -1,9 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Every page shows signed-in, per-user HR data, so pages render at request time (no prerender cache).
   turbopack: {
     rules: {
       "*.css": {
